@@ -42,7 +42,7 @@
 | 형상관리     | Gitlab                                                       |
 | 커뮤니케이션 | Mattermost, Notion, Slack                                    |
 | 디자인       | Figma                                                        |
-| 개발 환경    | - OS : Windows 10<br/>- DB : MariaDB 10.7.3<br/>- Server : AWS EC2, Ubuntu 20.04 LTS, Docker 20.10.14, Nginx 1.18.0, Jenkins 2.303.2 |
+| 개발 환경    | - OS : Windows 10<br/>- DB : MariaDB 10.7.3<br/>- Server : AWS EC2, Ubuntu 20.04 LTS, Nginx 1.18.0, Jenkins 2.303.2 |
 | Backend      | - Java JDK 11<br/>- SpringBoot 2.6.4, Spring JPA, Spring Security<br/>- Lombok 1.18.20, Swagger 2.9.2, Jwt 3.18.2 |
 | Frontend     | - HTML5, Node-Sass 7.0.1, TypeScript 4.6.2<br/>- React 17.0.2, React-Redux 7.2.6, Node.js 16.14.0, Yarn 1.22.17<br/>- Redux-Saga 1.1.3, React-router-dom 6.2.2, Styled-components 5.3.3, Material-UI 5.5.0, React-Apexcharts 1.4.0 |
 | Machine Learning | - Pandas<br/>- Scikit-learn                              |
